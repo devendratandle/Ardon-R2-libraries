@@ -1,0 +1,11 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# R2 build/run artifacts
+*.r2s         # saved session images
+.Rhistory
+.Rcache/
